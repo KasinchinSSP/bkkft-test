@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WhatsApp Web Lite</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <aside class="sidebar" id="sidebar">
+        <header class="sidebar-header">
+          <div class="avatar" aria-hidden="true">ME</div>
+          <h1>Chats</h1>
+        </header>
+
+        <label class="search-wrap" for="chat-search">
+          <input
+            id="chat-search"
+            type="text"
+            placeholder="Search chats"
+            autocomplete="off"
+          />
+        </label>
+
+        <ul id="chat-list" class="chat-list" aria-label="Conversations"></ul>
+      </aside>
+
+      <section class="chat-pane" aria-live="polite">
+        <header class="chat-header">
+          <button id="back-to-list" class="ghost-btn" type="button">←</button>
+          <div>
+            <h2 id="active-chat-name"></h2>
+            <p id="active-chat-status"></p>
+          </div>
+        </header>
+
+        <div id="messages" class="messages" aria-label="Messages"></div>
+
+        <form id="message-form" class="composer">
+          <input
+            id="message-input"
+            type="text"
+            placeholder="Type a message"
+            autocomplete="off"
+            required
+          />
+          <button type="submit">Send</button>
+        </form>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>
